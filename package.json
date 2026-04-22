@@ -1,0 +1,14 @@
+{
+  "name": "collab-ide",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:server": "cd apps/server && bun run dev",
+    "dev:web": "cd apps/web && bun run dev",
+    "build:web": "cd apps/web && bun run build",
+    "build:server": "cd apps/server && bun run build"
+  }
+}
